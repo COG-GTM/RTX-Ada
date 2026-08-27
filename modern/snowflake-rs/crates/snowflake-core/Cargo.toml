@@ -1,0 +1,19 @@
+[package]
+name = "snowflake-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Lock-free Snowflake ID generator, ported from ADO.Sequences.Snowflake (Ada)"
+
+[dependencies]
+
+[dev-dependencies]
+proptest = "1.5"
+criterion = "0.5"
+
+[[bench]]
+name = "throughput"
+harness = false
+
+[[example]]
+name = "parity"

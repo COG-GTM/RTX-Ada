@@ -1,0 +1,21 @@
+[package]
+name = "snowflake-svc"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "HTTP service exposing the snowflake-core ID generator"
+
+[dependencies]
+snowflake-core = { path = "../snowflake-core" }
+axum = "0.7"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "signal", "io-util"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+tower-http = { version = "0.6", features = ["set-header"] }
+regex = "1"
+
+[dev-dependencies]
+tower = { version = "0.5", features = ["util"] }
+http-body-util = "0.1"

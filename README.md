@@ -39,6 +39,13 @@ SQL queries.  You need at least one of these databases (or all of then),
 check the [Database Drivers](#database-drivers)
 section to install them.
 
+## C++ migration
+
+An incremental Ada → C++17 port of this library lives in [`cpp/`](cpp/).
+See [`cpp/MIGRATION.md`](cpp/MIGRATION.md) for the migration manifest and
+status, and [`cpp/PORTING_PLAYBOOK.md`](cpp/PORTING_PLAYBOOK.md) for the
+per-package porting procedure.
+
 ## Version 2.5.0   - Oct 2025
   - Feature #26: Add support for SQLCipher
   - Feature #27: Simplify data source connection string for SQLite
